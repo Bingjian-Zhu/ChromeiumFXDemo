@@ -1,10 +1,12 @@
+
+
 # ChromeiumFXDemo
 
 ### 运行Web项目步骤
 
 （1）cmd进入web文件夹，输入：`npm install`
 
-（2）输入：`npm run dev`
+（2）输入：`npm run dev`（运行后默认地址为 http://localhost:8080）
 
 
 ### 运行ChromeiumFXDemo客户端程序步骤
